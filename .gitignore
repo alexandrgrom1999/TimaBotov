@@ -1,0 +1,4 @@
+# Lock file Minecraft creates while the world is open
+session.lock
+# Minecraft's automatic backups of the previous save
+*.dat_old
